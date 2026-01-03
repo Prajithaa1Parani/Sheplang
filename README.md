@@ -49,7 +49,7 @@
 
 ---
 
-## 🎯 What is ShepLang?
+## What is ShepLang?
 
 **ShepLang** is the first programming language designed from the ground up for AI code generation with formal verification. Write your app in plain English, and ShepLang guarantees it's correct before it runs.
 
@@ -80,23 +80,23 @@ app DogReminders {
 
 ---
 
-##  Features
+## Features
 
-###  AI-Native Design
+### AI-Native Design
 - **Small, deterministic grammar** optimized for LLM generation
 - **Unambiguous syntax** with no unexpected edge cases
-- **Verified output** - AI cannot generate broken code
+- **Verified output** – AI cannot generate broken code.
 
-### 🔒 100% Verification Coverage
+### 100% Verification Coverage
 ShepVerify catches **ALL** common bugs before runtime:
 - ✅ **Type Safety** (40% of bugs)
 - ✅ **Null Safety** (30% of bugs)  
 - ✅ **API Validation** (20% of bugs)
 - ✅ **Exhaustiveness** (10% of bugs)
 
-**No other language offers this.**
+No other mainstream language currently offers this level of verification.
 
-### 🌐 Full-Stack in One Language
+### Full-Stack in One Language
 **Frontend (ShepLang):**
 ```sheplang
 view Dashboard:
@@ -117,7 +117,7 @@ POST /todos -> db.add("todos", body)
 
 **Verified Contract:** Frontend and backend types always match. Impossible to break.
 
-###  Project Wizard 🆕
+###  Project Wizard 
 **Intelligent project scaffolding with guided setup:**
 - ✅ **6-step guided questionnaire** for project requirements
 - ✅ **AI-powered scaffolding** with web search capabilities
@@ -135,7 +135,7 @@ POST /todos -> db.add("todos", body)
 - ✅ **Third-Party Integrations** - Stripe, SendGrid, Twilio
 - ✅ **Background Jobs** - Scheduled tasks and automation
 
-###  Import Real Projects from GitHub 🆕
+###  Import Real Projects from GitHub 
 **Convert production codebases to ShepLang with one click:**
 
 ```
@@ -159,7 +159,7 @@ ShepLang: Import from GitHub → https://github.com/boxyhq/saas-starter-kit
 - [shadcn-ui/taxonomy](https://github.com/shadcn-ui/taxonomy) - Full Next.js 13 app
 - [vercel/commerce](https://github.com/vercel/commerce) - E-commerce template
 
-### 🛠️ Compatible Project Stacks
+###  Compatible Project Stacks
 **These stacks convert 100% to ShepLang:**
 
 | Stack | Status | What Converts |
@@ -182,7 +182,7 @@ ShepLang: Import from GitHub → https://github.com/boxyhq/saas-starter-kit
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Installation
 
@@ -219,7 +219,7 @@ sheplang dev
 
 ---
 
-## � Installation
+##  Installation
 
 ### Prerequisites
 - **Node.js 20+**
@@ -261,7 +261,7 @@ pnpm dev
 
 ---
 
-## 🏗️ Repository Structure
+##  Repository Structure
 
 ```
 sheplang/
@@ -276,7 +276,7 @@ sheplang/
 │   ├── adapters/
 │   │   └── sheplang-to-boba/  # IR generator
 │   └── playground/        # Web-based IDE
-├── extension/             # VSCode extension
+├── extension/             # VS Code Extension
 ├── examples/              # Sample apps
 ├── docs/                  # Documentation
 └── scripts/               # Build tooling
@@ -284,7 +284,7 @@ sheplang/
 
 ---
 
-## � Production Status
+##  Production Status
 
 | Component | Status | Tests | Coverage |
 |-----------|--------|-------|----------|
@@ -304,4 +304,4 @@ sheplang/
 ✅ **Enterprise Features** (Workflows, Auth, Real-time)  
 ✅ **Third-Party Integrations** (Stripe, SendGrid, Twilio)  
 ✅ **100% Type Safety**  
-✅ **Production-Ready Output**”
+✅ **Production-Ready Output**
